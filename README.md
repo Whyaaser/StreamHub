@@ -1,2 +1,3 @@
 # StreamHub
 🎬 Ad-free multi-source streaming hub with server-side ad blocking, HLS player, and CORS proxy
+StreamHub is a self-hosted Node.js streaming aggregator that connects to multiple embed providers (such as VidSrc, SuperEmbed, and Embed.su) to deliver ad-free content. It features server-side ad blocking to strip scripts and trackers, a custom HLS.js player with adaptive bitrate and keyboard shortcuts, and a CORS proxy for seamless playback. The application uses Express and fetches streams in parallel from all connected sources based on TMDB IDs, providing a responsive UI for both desktop and mobile users.
